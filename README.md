@@ -68,7 +68,7 @@ Through this project, I gained practical experience in:
 https://webinar-g87c5imk4-web-5ff8.vercel.app/
 
 **GitHub Repository:**  
-https://github.com/prashithapragadeeswaran3/webinar
+https://github.com/prashithapragadeeswaran3/linkedin-landing-page/tree/main
 
 ---
 
